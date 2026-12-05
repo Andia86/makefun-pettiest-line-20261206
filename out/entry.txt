@@ -1,0 +1,1 @@
+The password field that waited until I typed 32 characters to reveal “no consecutive letters” and then cleared itself.
